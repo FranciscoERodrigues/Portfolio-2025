@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meu Portfolio pessoal">
+    <meta name="keywords" content="portfolio, projeto, sobre mim">
+    <meta name="robots" content="index,follow">
+    <meta name="author" content="Francisco Rodrigues">
+
+    <title>Meu Portfolio - Francisco Rodrigues</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="menu">
+            <h1>Portfolio</h1>
+            <a href="#">Início</a>
+            <a href="#texto01">Sobre mim</a>
+             <a href="#projetos">Meus Projetos</a>
+              <a href="#contato">Contato</a>
+
+            <button id="toggleDark" class="dark-btn">
+            <span class="icon">🌙</span>
+        </button>
+        </div>
+    </header>
+
+    <section>
+       
+        <div class="inicio">
+            <div class="img-text">
+                <h2>
+                    Olá! <br>
+                    Sou <span>Francisco Rodrigues,</span><br>
+                    desenvolvedor Front-End em formação.
+                </h2>
+
+                <img src="img/francisco.png" alt="foto de perfil">
+            </div>
+
+            <div class="redecontato">
+                <a href="https://github.com/FranciscoERodrigues"><img src="img/github.png" alt="Github"></a>
+                <a href="https://www.instagram.com/fnc.rodrigues/"><img src="img/instagram.png" alt="Instagram"></a>
+                <a href="https://www.linkedin.com/in/francisco-rodrigues-980477250/"><img src="img/linkedin.png"
+                        alt="LinkedIn"></a>
+            </div>
+        </div>
+
+       
+        <div class="sobre">
+            <div class="sobre-texto">
+                <h2 id="texto01">Sobre mim</h2>
+                <p>
+                    Olá! Sou Francisco Rodrigues, desenvolvedor Front-End em formação, com experiência em HTML, CSS,
+                    JavaScript e outros. Estou construindo minha trajetória na tecnologia criando interfaces limpas,
+                    responsivas e funcionais, sempre buscando entregar uma boa experiência ao usuário.
+                    <br><br>
+                    Gosto de transformar ideias em projetos reais, desenvolvendo páginas modernas, organizadas e com foco na
+                    simplicidade. Estou em constante evolução, praticando diariamente e aprimorando meu domínio das
+                    principais ferramentas do Front-End.
+                    <br><br>
+                    Também tenho experiência compartilhando conhecimento em projetos sociais, ensinando informática básica e
+                    ajudando pessoas a darem seus primeiros passos no mundo digital.
+                    <br><br>
+                    Meu objetivo é crescer como desenvolvedor Front-End e contribuir em projetos que exigem dedicação,
+                    criatividade e qualidade no código.
+                </p>
+            </div>
+
+            <img src="img/foto.jpg" alt="Foto de Francisco">
+        </div>
+
+        
+        <div class="projetos" id="projetos">
+            <h2>Alguns dos meus projetos</h2>
+
+            <div class="cards-container">
+
+                <div class="card">
+                    <a href="https://franciscoerodrigues.github.io/Contagem-Regressiva/">
+                        <img src="img/foguete.png" alt="Projeto 1">
+                    </a>
+                    <h3>Projeto 01</h3>
+                    <p>Contagem regressiva para uma abertura de site.</p>
+                </div>
+
+                <div class="card">
+                    <a href="https://franciscoerodrigues.github.io/jogo-Joquempo/">
+                        <img src="img/jokempo.png" alt="Projeto 2">
+                    </a>
+                    <h3>Projeto 02</h3>
+                    <p>Jogo Joquempô (Pedra, Papel e Tesoura).</p>
+                </div>
+
+                <div class="card">
+                    <a href="https://franciscoerodrigues.github.io/Calculadora-simples/">
+                        <img src="img/calculadora.png" alt="Projeto 3">
+                    </a>
+                    <h3>Projeto 03</h3>
+                    <p>Calculadora simples</p>
+                </div>
+
+                <div class="card">
+                    <a href="https://franciscoerodrigues.github.io/credit-card/">
+                        <img src="img/Cartao.png" alt="Projeto 4">
+                    </a>
+                    <h3>Projeto 04</h3>
+                    <p>Cartão de crédito com HTML e CSS simples</p>
+                </div>
+
+            </div>
+
+            <a href="https://github.com/FranciscoERodrigues?tab=repositories" class="mais-projetos">Mais Projetos</a>
+        </div>
+
+ <h2 id="contato">Entre em Contato</h2>
+    <form class="contato-form" action="https://formsubmit.co/franciscoeme21@gmail.com" method="POST">
+   
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="_template" value="table">
+
+    <input type="hidden" name="_next" value="https://seusite.com/obrigado.html">
+   
+
+    <div class="form-group">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+    </div>
+
+    <div class="form-group">
+        <label for="assunto">Assunto:</label>
+        <input type="text" id="assunto" name="assunto" placeholder="Ex: Proposta de projeto" required>
+    </div>
+
+    <div class="form-group">
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem aqui..." required></textarea>
+    </div>
+
+        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+    </form>
+
+    </section>
+
+</body>
+
+<script src="script.js"></script>
+
+<footer>
+    <p>&copy; 2025 - Desenvolvido por Francisco Rodrigues</p>
+</footer>
+
+</html>
